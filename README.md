@@ -76,3 +76,9 @@ Adds the object to a collection that will be displayed in a new window using
 
 Adds the object to a collection that will be displayed in a popup using
 `util.inspect()` when the process exits.
+
+## Related projects
+
+- [workmux](https://github.com/raine/workmux) — Git worktrees + tmux windows for parallel AI agent workflows
+- [tmux-bro](https://github.com/raine/tmux-bro) — Smart tmux session manager that sets up project-specific sessions automatically
+- [tmux-file-picker](https://github.com/raine/tmux-file-picker) — Pop up fzf in tmux to quickly insert file paths, perfect for AI coding assistants
